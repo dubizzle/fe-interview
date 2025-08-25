@@ -1,0 +1,23 @@
+{
+  "name": "frontend-interview-exercise",
+  "version": "1.0.0",
+  "description": "Frontend Interview Exercise - Todo List Application",
+  "main": "index.html",
+  "scripts": {
+    "dev": "browser-sync start --server --files '*.html, *.css, *.js' --port 3000 --open",
+    "start": "browser-sync start --server --files '*.html, *.css, *.js' --port 3000 --open"
+  },
+  "devDependencies": {
+    "browser-sync": "^2.29.3"
+  },
+  "keywords": [
+    "frontend",
+    "interview",
+    "exercise",
+    "todo",
+    "javascript",
+    "css"
+  ],
+  "author": "Your Organization",
+  "license": "MIT"
+}
